@@ -124,9 +124,7 @@ private extension WhatsNewView {
     
     /// The Title View
     var title: some View {
-        Text(
-            whatsNewText: self.whatsNew.title.text
-        )
+        Text(self.whatsNew.title.text)
         .font(.largeTitle.bold())
         .multilineTextAlignment(.center)
         .fixedSize(horizontal: false, vertical: true)
@@ -155,15 +153,11 @@ private extension WhatsNewView {
                 alignment: .leading,
                 spacing: self.layout.featureVerticalSpacing
             ) {
-                Text(
-                    whatsNewText: feature.title
-                )
+                Text(feature.title)
                 .font(.subheadline.weight(.semibold))
                 .foregroundColor(.primary)
                 .fixedSize(horizontal: false, vertical: true)
-                Text(
-                    whatsNewText: feature.subtitle
-                )
+                Text(feature.subtitle)
                 .font(.subheadline)
                 .foregroundColor(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
@@ -201,9 +195,7 @@ private extension WhatsNewView {
                         }
                     }
                 ) {
-                    Text(
-                        whatsNewText: secondaryAction.title
-                    )
+                    Text(secondaryAction.title)
                 }
                 #if os(macOS)
                 .buttonStyle(
@@ -223,9 +215,7 @@ private extension WhatsNewView {
                     self.whatsNew.primaryAction.onDismiss?()
                 }
             ) {
-                Text(
-                    whatsNewText: self.whatsNew.primaryAction.title
-                )
+                Text(self.whatsNew.primaryAction.title)
             }
             .buttonStyle(
                 PrimaryButtonStyle(

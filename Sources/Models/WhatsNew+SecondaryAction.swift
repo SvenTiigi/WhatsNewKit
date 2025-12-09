@@ -10,8 +10,8 @@ public extension WhatsNew {
         // MARK: Properties
         
         /// The title Text
-        public var title: Text
-        
+        public var title: AttributedString
+
         /// The foreground color
         public var foregroundColor: Color
         
@@ -30,7 +30,7 @@ public extension WhatsNew {
         ///   - hapticFeedback: The optional HapticFeedback. Default value `nil`
         ///   - action: The Action
         public init(
-            title: Text,
+            title: AttributedString,
             foregroundColor: Color = {
                 #if os(visionOS)
                 .primary

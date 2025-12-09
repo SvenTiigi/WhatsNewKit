@@ -10,7 +10,7 @@ public extension WhatsNew {
         // MARK: Properties
         
         /// The title Text
-        public var title: Text
+        public var title: AttributedString
         
         /// The background color
         public var backgroundColor: Color
@@ -34,7 +34,7 @@ public extension WhatsNew {
         ///   - hapticFeedback: The optional HapticFeedback. Default value `nil`
         ///   - onDismiss: The optional on dismiss closure. Default value `nil`
         public init(
-            title: Text = "Continue",
+            title: AttributedString = "Continue",
             backgroundColor: Color = .accentColor,
             foregroundColor: Color = .white,
             hapticFeedback: HapticFeedback? = nil,

@@ -13,11 +13,11 @@ public extension WhatsNew {
         public var image: Image
         
         /// The title Text
-        public var title: Text
-        
+        public var title: AttributedString
+
         /// The subtitle Text
-        public var subtitle: Text
-        
+        public var subtitle: AttributedString
+
         // MARK: Initializer
         
         /// Creates a new instance of `WhatsNew.Feature`
@@ -27,8 +27,8 @@ public extension WhatsNew {
         ///   - subtitle: The subtitle Text
         public init(
             image: Image,
-            title: Text,
-            subtitle: Text
+            title: AttributedString,
+            subtitle: AttributedString
         ) {
             self.image = image
             self.title = title
