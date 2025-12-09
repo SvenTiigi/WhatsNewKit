@@ -10,8 +10,8 @@ public extension WhatsNew {
         // MARK: Properties
         
         /// The title Text
-        public var text: Text
-        
+        public var text: AttributedString
+
         /// The foreground color
         public var foregroundColor: Color
         
@@ -22,7 +22,7 @@ public extension WhatsNew {
         ///   - text: The title Text
         ///   - foregroundColor: The foreground color. Default value `.primary`
         public init(
-            text: Text,
+            text: AttributedString,
             foregroundColor: Color = .primary
         ) {
             self.text = text
